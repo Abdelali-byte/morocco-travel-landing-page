@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morocco Travel Guide</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, sans-serif;
+        }
+
+        body {
+            background: url("https://i.postimg.cc/nhXwSrw4/High-Quality-Instagram-Cover1-Moroccan-Morpho.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        /* NAVBAR */
+        nav {
+            width: 100%;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(8px);
+            background: rgba(0, 0, 0, 0.35);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+        }
+
+        nav .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #facc15;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 28px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #facc15;
+        }
+
+        /* HERO SECTION */
+        .overlay {
+            background: rgba(0, 0, 0, 0.55);
+            min-height: 100vh;
+            padding: 120px 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .content {
+            max-width: 700px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        h1 span {
+            color: #facc15;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #f97316, #facc15);
+            color: #111;
+            font-weight: bold;
+            border-radius: 999px;
+            text-decoration: none;
+            text-transform: uppercase;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        /* GUIDE SECTION */
+        #guide {
+            background: rgba(0, 0, 0, 0.75);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        #guide h2 {
+            font-size: 2.4rem;
+            margin-bottom: 20px;
+            color: #facc15;
+            text-transform: uppercase;
+        }
+
+        #guide .items {
+            max-width: 900px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        #guide .item {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            transition: 0.3s;
+        }
+
+        #guide .item:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        #guide .item h3 {
+            margin-bottom: 10px;
+            color: #facc15;
+        }
+
+        /* CONTACT SECTION */
+        #contact {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        #contact h2 {
+            font-size: 2.4rem;
+            margin-bottom: 20px;
+            color: #facc15;
+            text-transform: uppercase;
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        input,
+        textarea {
+            padding: 14px;
+            border-radius: 10px;
+            border: none;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        textarea {
+            height: 140px;
+            resize: none;
+        }
+
+        .send-btn {
+            padding: 14px;
+            background: linear-gradient(135deg, #f97316, #facc15);
+            border: none;
+            border-radius: 999px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Morocco Guide</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#guide">Guide</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <div class="overlay" id="home">
+        <div class="content">
+            <h1>Morocco <span>Survival Guide</span></h1>
+            <p>Get your complete travel guide with real Moroccan tips.</p>
+
+            <a class="btn" href="https://abdelali-byte.github.io/morocco-travel-guide/" target="_blank">
+                Get Your Guide
+            </a>
+        </div>
+    </div>
+
+    <!-- GUIDE SECTION -->
+    <section id="guide">
+        <h2>What’s Inside the Guide</h2>
+
+        <div class="items">
+            <div class="item">
+                <h3>🗺️ Essential Travel Tips</h3>
+                <p>How to move safely in Moroccan cities, medinas, and souks.</p>
+            </div>
+
+            <div class="item">
+                <h3>💬 Survival Phrases</h3>
+                <p>Darija & Arabic expressions that help you communicate like a local.</p>
+            </div>
+
+            <div class="item">
+                <h3>🍲 Food & Culture</h3>
+                <p>What to eat, how to behave, and how to avoid tourist traps.</p>
+            </div>
+
+            <div class="item">
+                <h3>🚕 Transport Guide</h3>
+                <p>Taxi rules, buses, trains, and how to negotiate prices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form id="contactForm" action="https://formspree.io/f/xbdnvqjo" method="POST">
+            <input type="text" name="name" id="name" placeholder="Your Name" required>
+
+            <input type="email" name="email" id="email" placeholder="Your Email" required>
+
+            <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+
+            <button class="send-btn" type="submit">Send Message</button>
+
+            <!-- Success Message -->
+            <p id="successMsg" style="color:#4ade80; display:none; margin-top:10px;">
+                ✔ Your message has been sent successfully!
+            </p>
+
+            <!-- Error Message -->
+            <p id="errorMsg" style="color:#f87171; display:none; margin-top:10px;">
+                ✖ Please enter a valid email address.
+            </p>
+        </form>
+    </section>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault(); // Prevent default submit
+
+            const email = document.getElementById("email").value;
+            const successMsg = document.getElementById("successMsg");
+            const errorMsg = document.getElementById("errorMsg");
+
+            // Email validation (simple & effective)
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+                errorMsg.style.display = "block";
+                successMsg.style.display = "none";
+                return;
+            }
+
+            // If email is valid → send form
+            fetch("https://formspree.io/f/xbdnvqjo", {
+                method: "POST",
+                headers: { "Accept": "application/json" },
+                body: new FormData(this)
+            })
+                .then(response => {
+                    if (response.ok) {
+                        successMsg.style.display = "block";
+                        errorMsg.style.display = "none";
+                        this.reset(); // Clear form
+                    } else {
+                        errorMsg.style.display = "block";
+                        successMsg.style.display = "none";
+                    }
+                })
+                .catch(() => {
+                    errorMsg.style.display = "block";
+                    successMsg.style.display = "none";
+                });
+        });
+    </script>
+    <!-- FOOTER -->
+    <footer style="
+  background: rgba(0,0,0,0.75);
+  padding: 30px 20px;
+  text-align: center;
+  color: #fff;
+  margin-top: 0;
+">
+
+        <h3 style="margin-bottom: 15px; font-size: 1.4rem; color: #facc15;">
+            Follow Me
+        </h3>
+
+        <div style="
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+  ">
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/menfou1973?igsh=MWQ0cTFqam8xM3o4cg==" target="_blank"
+                style="color:#fff; font-size:1.6rem; transition:0.3s;">
+                <span style="font-size:1.8rem;">📸</span>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/profile.php?id=61590759592454" target="_blank"
+                style="color:#fff; font-size:1.6rem; transition:0.3s;">
+                <span style="font-size:1.8rem;">📘</span>
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@abdelalimenfou?is_from_webapp=1&sender_device=pc" target="_blank"
+                style="color:#fff; font-size:1.6rem; transition:0.3s;">
+                <span style="font-size:1.8rem;">🎵</span>
+            </a>
+
+            <!-- Threads -->
+            <a href="https://www.threads.com/@menfou1973?__pwa=1" target="_blank"
+                style="color:#fff; font-size:1.6rem; transition:0.3s;">
+                <span style="font-size:1.8rem;">#️⃣</span>
+
+            </a>
+
+        </div>
+
+        <p style="font-size:0.9rem; color:#ccc;">
+            © 2026 Morocco Travel Survival Guide — All Rights Reserved
+        </p>
+
+    </footer>
+
+    </section>
+
+</body>
+
+</html>
