@@ -63,7 +63,15 @@
             color: #facc15;
         }
 
-        /* HERO SECTION */
+        /* HERO */
+        /* Strong Hover for HERO buttons */
+        .btn:hover {
+            transform: translateY(-8px) scale(1.10);
+            box-shadow: 0 0 22px rgba(250, 204, 21, 0.85);
+            background: linear-gradient(135deg, #facc15, #f97316);
+            transition: 0.25s ease;
+        }
+
         .overlay {
             background: rgba(0, 0, 0, 0.55);
             min-height: 100vh;
@@ -145,7 +153,7 @@
             color: #facc15;
         }
 
-        /* CONTACT SECTION */
+        /* CONTACT */
         #contact {
             background: rgba(0, 0, 0, 0.85);
             padding: 80px 20px;
@@ -197,7 +205,6 @@
             padding: 35px 20px;
             text-align: center;
             color: #fff;
-            margin-top: 0;
         }
 
         .footer h3 {
@@ -221,13 +228,11 @@
             transition: 0.3s ease;
         }
 
-        /* حركة الأيقونة */
         .icon:hover {
             transform: translateY(-10px) scale(1.15);
             color: #facc15;
         }
 
-        /* Tooltip */
         .tooltip {
             position: absolute;
             top: -28px;
@@ -243,7 +248,6 @@
             transition: 0.3s ease;
         }
 
-        /* ظهور الاسم */
         .icon:hover .tooltip {
             opacity: 1;
             top: -40px;
@@ -277,6 +281,13 @@
             <a class="btn" href="https://abdelali-byte.github.io/morocco-travel-guide/" target="_blank">
                 Get Your Guide
             </a>
+
+            <!-- AI BUTTON -->
+            <a class="btn" href="https://aistudio.instagram.com/ai/917839393998239/" target="_blank"
+                style="margin-top:15px; display:inline-block; background:linear-gradient(135deg,#22c55e,#4ade80);">
+                Try My Arabic & Darija AI
+            </a>
+
         </div>
     </div>
 
@@ -307,41 +318,75 @@
         </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT -->
     <section id="contact">
-
         <h2>Contact Me</h2>
 
         <form id="contactForm" action="https://formspree.io/f/xbdnvqjo" method="POST">
             <input type="text" name="name" id="name" placeholder="Your Name" required>
-
             <input type="email" name="email" id="email" placeholder="Your Email" required>
-
             <textarea name="message" id="message" placeholder="Your Message" required></textarea>
-
             <button class="send-btn" type="submit">Send Message</button>
 
-            <!-- Success Message -->
             <p id="successMsg" style="color:#4ade80; display:none; margin-top:10px;">
                 ✔ Your message has been sent successfully!
             </p>
 
-            <!-- Error Message -->
             <p id="errorMsg" style="color:#f87171; display:none; margin-top:10px;">
                 ✖ Please enter a valid email address.
             </p>
         </form>
     </section>
 
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>Follow Me</h3>
+
+        <div class="social-icons">
+
+            <a href="https://instagram.com" target="_blank" class="icon">
+                <span class="tooltip">Instagram</span>
+                📸
+            </a>
+
+            <a href="https://facebook.com" target="_blank" class="icon">
+                <span class="tooltip">Facebook</span>
+                📘
+            </a>
+
+            <a href="https://tiktok.com" target="_blank" class="icon">
+                <span class="tooltip">TikTok</span>
+                🎵
+            </a>
+
+            <a href="https://www.threads.net" target="_blank" class="icon">
+                <span class="tooltip">Threads</span>
+                #️⃣
+            </a>
+
+            <a href="https://github.com/Abdelali-byte" target="_blank" class="icon">
+                <span class="tooltip">GitHub</span>
+                🐙
+            </a>
+
+            <a href="https://aistudio.instagram.com/ai/917839393998239/" target="_blank" class="icon">
+                <span class="tooltip">My AI Teacher</span>
+                🤖
+            </a>
+
+        </div>
+
+        <p class="copy">© 2026 Morocco Travel Survival Guide — All Rights Reserved</p>
+    </footer>
+
     <script>
         document.getElementById("contactForm").addEventListener("submit", function (e) {
-            e.preventDefault(); // Prevent default submit
+            e.preventDefault();
 
             const email = document.getElementById("email").value;
             const successMsg = document.getElementById("successMsg");
             const errorMsg = document.getElementById("errorMsg");
 
-            // Email validation (simple & effective)
             const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
             if (!emailPattern.test(email)) {
@@ -350,7 +395,6 @@
                 return;
             }
 
-            // If email is valid → send form
             fetch("https://formspree.io/f/xbdnvqjo", {
                 method: "POST",
                 headers: { "Accept": "application/json" },
@@ -360,7 +404,7 @@
                     if (response.ok) {
                         successMsg.style.display = "block";
                         errorMsg.style.display = "none";
-                        this.reset(); // Clear form
+                        this.reset();
                     } else {
                         errorMsg.style.display = "block";
                         successMsg.style.display = "none";
@@ -372,50 +416,6 @@
                 });
         });
     </script>
-    <!-- FOOTER -->
-    <footer class="footer">
-        <h3>Follow Me</h3>
-
-        <div class="social-icons">
-
-            <!-- Instagram -->
-            <a href="https://www.instagram.com/menfou1973?igsh=MWQ0cTFqam8xM3o4cg==" target="_blank" class="icon">
-                <span class="tooltip">Instagram</span>
-                <i class="fab">📸</i>
-            </a>
-
-            <!-- Facebook -->
-            <a href="https://www.facebook.com/profile.php?id=61590759592454" target="_blank" class="icon">
-                <span class="tooltip">Facebook</span>
-                <i class="fab">📘</i>
-            </a>
-
-            <!-- TikTok -->
-            <a href="https://www.tiktok.com/@abdelalimenfou?is_from_webapp=1&sender_device=pc" target="_blank"
-                class="icon">
-                <span class="tooltip">TikTok</span>
-                <i class="fab">🎵</i>
-            </a>
-
-            <!-- Threads -->
-            <a href="https://www.threads.com/@menfou1973?__pwa=1" target="_blank" class="icon">
-                <span class="tooltip">Threads</span>
-                <i class="fab">#️⃣</i>
-
-            </a>
-            <!-- GitHub -->
-            <a href="https://github.com/Abdelali-byte" target="_blank" class="icon">
-                <span class="tooltip">GitHub</span>
-                🐙
-            </a>
-
-        </div>
-
-        <p class="copy">© 2026 Morocco Travel Survival Guide — All Rights Reserved</p>
-
-    </footer>
-
-    </section>
 
 </body>
 
